@@ -1,0 +1,33 @@
+.feedback-container {
+    color: white;
+}
+
+.feedback-container h2 {
+    margin-bottom: 20px;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: #1c1c1c;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.feedback-form input,
+.feedback-form textarea,
+.feedback-form select {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+}
+
+.feedback-form button {
+    background: #800020;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
